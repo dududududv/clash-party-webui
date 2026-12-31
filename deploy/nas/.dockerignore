@@ -3,3 +3,4 @@
 !web/*
 web/node_modules
 web/dist
+web/server.cjs
