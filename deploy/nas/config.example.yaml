@@ -1,0 +1,35 @@
+mixed-port: 7890
+allow-lan: true
+authentication:
+  - 'nas:PROXY_PASSWORD'
+external-controller: 0.0.0.0:9090
+secret: WEB_SECRET
+mode: rule
+log-level: info
+unified-delay: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+tun:
+  enable: false
+
+# 使用订阅时，取消下面整个 proxy-providers 区块和 use 行的注释。
+# proxy-providers:
+#   subscription:
+#     type: http
+#     url: 'https://example.com/replace-with-your-url'
+#     path: ./providers/subscription.yaml
+#     interval: 21600
+#     health-check:
+#       enable: true
+#       url: https://www.gstatic.com/generate_204
+#       interval: 600
+
+proxy-groups:
+  - name: 节点选择
+    type: select
+    proxies: [DIRECT, REJECT]
+    # use: [subscription]
+
+rules:
+  - MATCH,节点选择

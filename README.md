@@ -1,3 +1,5 @@
+**[NAS 版部署与开发说明](deploy/nas/README.md)** · 本分支的 NAS 版本使用 React WebUI 和无头 Mihomo。以下为上游桌面版文档。
+
 <h3 align="center">
   <img height='48px' src='./images/icon-white.png#gh-dark-mode-only'>
   <img height='48px' src='./images/icon-black.png#gh-light-mode-only'>
